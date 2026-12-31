@@ -1,0 +1,18 @@
+Ayşe Demir: Herkese günaydın. Bugün mobil uygulamanın ikinci sürümünü ve destek taleplerini konuşacağız.
+Mehmet Şahin: Ben başlayayım. Bildirim özelliği tamamlandı, testleri de geçti. Yalnız Android tarafında uygulama açılışı yaklaşık dört saniye sürüyor, bu çok yavaş.
+Ayşe Demir: Bunu kim inceleyecek?
+Mehmet Şahin: Ben bakarım. Salı gününe kadar nedenini bulup size yazarım.
+Zeynep Çağlar: Tasarım tarafında koyu tema hazır. Bence ikinci sürüme bir de sesli arama ekleyelim, kullanıcılar çok istiyor.
+Ayşe Demir: Güzel fikir ama bu sürüme yetişmez. Sesli aramayı şimdilik eklemiyoruz.
+Zeynep Çağlar: Tamam, anladım.
+Emre Aydın: Destek tarafında geçen ay iki yüz kırk talep geldi. Yarısından fazlası şifre sıfırlama ile ilgili.
+Ayşe Demir: O zaman şifre sıfırlama ekranını sadeleştirelim. Zeynep, yeni ekranı sen çizer misin?
+Zeynep Çağlar: Olur, cuma gününe kadar taslağı paylaşırım.
+Mehmet Şahin: Yayın tarihi hâlâ on Şubat mı?
+Ayşe Demir: Önce on Şubat demiştik ama açılış sorununu çözmeden çıkmayalım. Yayını yirmi dört Şubat'a alıyoruz, kesin karar bu.
+Emre Aydın: Müşterilere duyuru metni de lazım.
+Ayşe Demir: Evet, birinin onu yazması gerekiyor. Kimin yazacağına sonra karar veririz.
+Emre Aydın: Bir de eski Android sürümlerini desteklemeyi bırakacak mıyız?
+Ayşe Demir: Onu henüz bilmiyorum. Kullanım rakamlarına bakmadan karar vermeyelim, gelecek toplantıda konuşuruz.
+Mehmet Şahin: Tamamdır. Benden bu kadar.
+Ayşe Demir: Teşekkürler, iyi çalışmalar.

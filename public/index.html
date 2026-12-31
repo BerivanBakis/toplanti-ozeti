@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toplantı Özeti</title>
+<link rel="stylesheet" href="/stil.css">
+</head>
+<body>
+<main>
+  <h1>Toplantı Özeti</h1>
+  <p class="giris">Zoom kaydını seçin, özeti PDF olarak alın. Kayıt bu bilgisayardan dışarı çıkmaz.</p>
+  <div id="eksik" class="uyari" hidden></div>
+  <label id="alan" class="alan">
+    <input id="dosya" type="file" accept=".vtt,.txt,.m4a,.mp4,.mp3,.wav">
+    <strong>Dosya seçin veya buraya sürükleyin</strong>
+    <span>Ses veya video: m4a, mp4, mp3, wav. Zoom dökümü: vtt, txt.</span>
+  </label>
+  <p id="asama" role="status"></p>
+  <section id="sonuc" hidden>
+    <h2 id="baslik"></h2>
+    <p id="ozet"></p>
+    <div id="ayrinti"></div>
+    <a id="indir" class="dugme">PDF'i indir</a>
+  </section>
+</main>
+<script src="/uygulama.js"></script>
+</body>
+</html>
