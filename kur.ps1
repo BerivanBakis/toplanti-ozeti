@@ -10,9 +10,9 @@ $curl = Join-Path $env:SystemRoot 'System32\curl.exe'
 # Var:   bulunursa indirme atlanır (elle konmuş başka bir model de olabilir)
 # Hedef: zip ise açılacağı klasör, değilse dosyanın kendisi
 $liste = @(
-    @{ Ad = 'Node.js'; Var = 'araclar\node\node-v*\node.exe'; Hedef = 'araclar\node'; Boyut = 41382715
-       Url = 'https://nodejs.org/dist/v26.15.1/node-v26.15.1-win-x64.zip'
-       Sha = 'd2547f11d5f9b9d227c73ae32ce7c47ea9acfdf1fe77421268909c5e0c37de1e' }
+    @{ Ad = 'Node.js'; Var = 'araclar\node\node.exe'; Hedef = 'araclar\node\node.exe'; Boyut = 100523336
+       Url = 'https://nodejs.org/dist/v26.15.1/win-x64/node.exe'
+       Sha = 'b1ace379282a421fdd144e7b4b6870bec23daba268f8919e3405b307d7c5500e' }
     @{ Ad = 'Ses aracı (whisper.cpp)'; Var = 'araclar\whisper'; Hedef = 'araclar\whisper'; Boyut = 9168428
        Url = 'https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-bin-x64.zip'
        Sha = 'ecca07b277d943e9b9f4712856a144b857271a6b333104e511e1988e80db582b' }
@@ -51,7 +51,7 @@ function Install-Dosya($d) {
     New-Item -ItemType Directory -Force (Split-Path $hedef) | Out-Null
     if ($parca.EndsWith('.zip')) {
         # Yarım açılmış klasör "kurulu" sayılmasın: önce ayrı yere aç, sonra taşı.
-        $acik = "$parca.acik"
+        $acik = Join-Path $gecici 'acik'
         if (Test-Path -LiteralPath $acik) { Remove-Item -LiteralPath $acik -Recurse -Force }
         Expand-Archive -LiteralPath $parca -DestinationPath $acik
         Move-Item -LiteralPath $acik -Destination $hedef
