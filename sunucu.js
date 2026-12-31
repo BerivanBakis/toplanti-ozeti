@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const http = require('http');
 const { randomUUID } = require('crypto');
+const { spawn } = require('child_process');
 const { pipeline } = require('stream/promises');
 const { Transform } = require('stream');
 const { coz } = require('./lib/transkript');
@@ -118,7 +119,9 @@ sunucu.on('error', (e) => {
 });
 sunucu.listen(PORT, '127.0.0.1', () => {
   sil(GECICI); // Yarıda kapanmış bir çalışmadan kalan toplantı verisi durmasın.
-  console.log(`Toplantı Özeti hazır: http://127.0.0.1:${PORT}`);
+  const adres = `http://127.0.0.1:${PORT}`;
+  console.log(`Toplantı Özeti hazır: ${adres}\nKullanırken bu pencereyi açık bırakın. Kapatmak için Ctrl+C.`);
+  if (process.env.TARAYICI_AC) spawn('explorer.exe', [adres], { stdio: 'ignore' }).on('error', () => {});
 });
 process.on('exit', modeller.durdur);
 for (const s of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.on(s, () => process.exit(0));
